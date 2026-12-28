@@ -1,0 +1,16 @@
+{
+  "name": "منظّم اليوم — تنظيم الوقت والمهام",
+  "short_name": "منظّم اليوم",
+  "description": "إدارة اليوم: مهام متكررة ولمرة واحدة، أولويات، طابور تنفيذ، تركيز، ومحاسبة آخر اليوم.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f1116",
+  "theme_color": "#4f46e5",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
